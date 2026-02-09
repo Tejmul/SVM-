@@ -59,3 +59,4 @@ Adjust **`FLOOR_CAT_IDS`** to match the category IDs used for “floor” in you
 
 - **`svm_floor.ipynb`** — End-to-end pipeline: data loading, feature extraction, SVM training, evaluation, and pixel-wise prediction.
 # SVM
+# SVM-
